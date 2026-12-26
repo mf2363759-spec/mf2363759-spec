@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Farhan 👋
 
-**ICS Student · Aspiring Software Developer · Project Builder**
+**ICS Student · Aspiring Software Developer · Project Builder**\n\n🌐 **Portfolio:** [mf2363759-spec.github.io](https://mf2363759-spec.github.io) · 💻 **GitHub:** [@mf2363759-spec](https://github.com/mf2363759-spec)
 
 I'm a student from Pakistan who enjoys turning ideas into practical software. I'm building my skills through hands-on projects in web development, Python, machine learning, and 3D game development.
 
